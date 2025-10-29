@@ -1,15 +1,24 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Poppins, Nunito_Sans, Roboto } from "next/font/google";
 import "./globals.css";
+import NavBar from "./component/NavBar";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const poppins = Poppins({
   subsets: ["latin"],
+  variable: "--font-poppins",
+  weight: ["400", "500", "600", "700"], // you can adjust based on your Figma
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const nunito = Nunito_Sans({
   subsets: ["latin"],
+  variable: "--font-nunito",
+  weight: ["400", "600"],
+});
+
+const roboto = Roboto({
+  subsets: ["latin"],
+  variable: "--font-roboto",
+  weight: ["400", "500"],
 });
 
 export const metadata: Metadata = {
@@ -24,7 +33,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body className={`${roboto.variable} ${nunito.variable} ${poppins.variable}`}>
+        <NavBar />
         {children}
       </body>
     </html>
