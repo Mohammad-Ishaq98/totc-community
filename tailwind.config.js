@@ -5,6 +5,7 @@ module.exports = {
     "./app/**/*.{js,ts,jsx,tsx}", // ✅ if using Next.js App Router
     "./pages/**/*.{js,ts,jsx,tsx}", // ✅ if using Pages Router
     "./components/**/*.{js,ts,jsx,tsx}", // ✅ scan all components
+    "./utilities/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
     extend: {
@@ -29,5 +30,3 @@ module.exports = {
   },
   plugins: [],
 };
-
-// popins,Nunito Sans, roboto
