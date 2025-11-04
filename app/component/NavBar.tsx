@@ -183,8 +183,8 @@ const NavBar = () => {
                    text-black
                    lg:text-sm md:text-base
                    px-[2rem] py-[0.75rem] 
-                  md:px-[1.25rem] md:py-[1rem]
-                 lg:px-[1.75rem] lg:py-[0.9rem]
+                   md:px-[1.25rem] md:py-[1rem]
+                   lg:px-[1.75rem] lg:py-[0.9rem]
                    xl:px-[3rem] xl:py-[0.95rem]
                    2xl:px-[3.125rem] 2xl:py-[1rem]
                    2xl:mr-[1.6rem]
