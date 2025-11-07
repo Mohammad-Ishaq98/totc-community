@@ -3,6 +3,7 @@ import Image from "next/image";
 import CustomButtons from "./component/CustomButtons";
 import CounterOnScroll from "@/utilities/CounterOnScroll";
 import Link from "next/link";
+import SliderPage from "./component/SliderPage";
 export default function Home() {
   return (
     <main>
@@ -132,6 +133,7 @@ export default function Home() {
           {/* section intro */}
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-14">
+
             <div className="intro_container relative text-center shadow-lg shadow-gray-500/50 rounded-xl md:pt-10 xl:pt-[8.125rem] xl:pb-[3.8rem] px-4 py-3 md:py-[1.2rem]">
               <div className="flex justify-center absolute left-[36%] top-[-43%] md:left-[27%] md:top-[-16%] lg:left-[36%] lg:top-[-18%] xl:left-[40%] xl:top-[-16%]">
                 <Image
@@ -146,7 +148,7 @@ export default function Home() {
                 Online Billing,
                 <br className="hidden md:inline" /> Invoicing, & Contracts
               </h4>
-              <p className="text-[#696984] text-[.9rem] mt-[2.9rem] md:text-[1rem] xl:text-[1.25rem]">
+              <p className="text-[#696984] mt-[2.9rem] text-[.5rem] md:text-[0.8rem] xl:text-[1.25rem]">
                 Simple and secure control of your{" "}
                 <br className="hidden lg:inline" /> organization’s financial and
                 legal <br className="hidden lg:inline" /> transactions. Send
@@ -169,7 +171,7 @@ export default function Home() {
                 Online Billing,
                 <br className="hidden md:inline" /> Invoicing, & Contracts
               </h4>
-              <p className="text-[#696984] text-[.9rem] mt-[2.9rem] md:text-[1rem] xl:text-[1.25rem]">
+              <p className="text-[#696984] mt-[2.9rem] text-[.5rem] md:text-[0.8rem] xl:text-[1.25rem]">
                 Simple and secure control of your{" "}
                 <br className="hidden lg:inline" /> organization’s financial and
                 legal <br className="hidden lg:inline" /> transactions. Send
@@ -178,7 +180,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="intro_container relative text-center shadow-lg shadow-gray-500/50 rounded-xl md:pt-10 xl:pt-[8.125rem] xl:pb-[3.8rem] px-4 py-3 md:py-[1.2rem]">
+           <div className="intro_container relative text-center shadow-lg shadow-gray-500/50 rounded-xl md:pt-10 xl:pt-[8.125rem] xl:pb-[3.8rem] px-4 py-3 md:py-[1.2rem]">
               <div className="flex justify-center absolute left-[36%] top-[-43%] md:left-[27%] md:top-[-16%] lg:left-[36%] lg:top-[-18%] xl:left-[40%] xl:top-[-16%]">
                 <Image
                   src="/all-in-one-logo1.png"
@@ -192,7 +194,7 @@ export default function Home() {
                 Online Billing,
                 <br className="hidden md:inline" /> Invoicing, & Contracts
               </h4>
-              <p className="text-[#696984] text-[.9rem] mt-[2.9rem] md:text-[1rem] xl:text-[1.25rem]">
+              <p className="text-[#696984] mt-[2.9rem] text-[.5rem] md:text-[0.8rem] xl:text-[1.25rem]">
                 Simple and secure control of your{" "}
                 <br className="hidden lg:inline" /> organization’s financial and
                 legal <br className="hidden lg:inline" /> transactions. Send
@@ -253,7 +255,6 @@ export default function Home() {
                    lg:px-[1.75rem] lg:py-[0.9rem]
                    xl:px-[3rem] xl:py-[0.95rem]
                    2xl:px-[3.125rem] 2xl:py-[1rem]
-                   
                    rounded-full 
                    hover:bg-primary"
                   handleClick={() => {}}
@@ -316,7 +317,9 @@ export default function Home() {
                 <br className="hidden lg:inline" /> and online schools manage
                 scheduling, attendance,
                 <br className="hidden lg:inline" /> payments and virtual
-                classrooms all in one secure cloud- <br className="hidden lg:inline" />based system.
+                classrooms all in one secure cloud-{" "}
+                <br className="hidden lg:inline" />
+                based system.
                 <br />
               </p>
               <Link href="/">
@@ -327,10 +330,10 @@ export default function Home() {
 
               {/* 2 ellipse section */}
               <div className="big_ellipse absolute left-[-3%] top-[-6%] z-[-1]">
-                <img src="/Ellipse-big.png" width={73} height={73}/>
+                <img src="/Ellipse-big.png" width={73} height={73} />
               </div>
               <div className="small_ellipse absolute right-[47%] bottom-[58%]">
-                <img src="/Ellipse-small.png" width={30} height={30}/>
+                <img src="/Ellipse-small.png" width={30} height={30} />
               </div>
             </div>
 
@@ -351,61 +354,276 @@ export default function Home() {
       </section>
       {/* what is totc section end */}
 
-
-
       {/* our features start */}
       <section className="pt-[12.1rem] pb-[2.9rem]">
-          {/* user interface start */}
+        {/* user interface start */}
 
-          <div className="intro">
-            <h3 className="text-[#2F327D] text-3xl"><span className="text-accent">Our</span>Features</h3>
-            <p className="mt-[3.5rem] mb-[11.3rem]">This very extraordinary feature, can make learning activities more efficient</p>
+        <div className="container">
+          <div className="intro text-center">
+            <h3 className="text-[#2F327D] text-3xl font-semibold">
+              <span className="text-accent">Our</span> Features
+            </h3>
+            <p className="mt-[3.5rem] mb-[11.3rem] lg:mb-10">
+              This very extraordinary feature, can make learning activities more
+              efficient
+            </p>
           </div>
 
           <div className="img_intro">
-            <div className="grid grid-cols-1 md:grid-cols-2">
-              <div className="img_wrapper w-full h-[30.3rem]">
+            <div className="grid grid-cols-1 lg:grid-cols-2">
+              <div className="img_wrapper relative w-full h-[15.3rem] lg:h-[30.3rem]">
                 <Image
-                src="/totc-img-one.png"
-                alt="totc-img-one"
-                fill
-                className="object-cover"
-              />
+                  src="/feature-vdo-call.png"
+                  alt="feature-vdo-call"
+                  fill
+                  className="object-contain"
+                />
+
+                {/* ellipse section */}
+                <div
+                  className="green absolute 
+                lg:left-[5%] lg:top-[9%]
+                xl:left-[7%] xl:top-[5%] 
+                2xl:left-[7%] 2xl:top-[-6%] 
+                z-[-1]
+                md:w-[1rem] md:h-[1rem]
+                lg:w-[1rem] lg:h-[1rem] 
+                xl:w-[2.8rem] xl:h-[2.8rem]
+                2xl:w-[8.8rem] 2xl:h-[8.8rem]
+                "
+                >
+                  <img src="/Ellipse-big.png" />
+                </div>
+
+                <div
+                  className="cyan absolute 
+                lg:left-[15%] lg:top-[5%]
+                2xl:left-[25%] 2xl:top-[-6%] 
+                z-[-1]"
+                >
+                  <img src="/Ellipse-cyan.png" width={30} height={30} />
+                </div>
+                <div className="violet absolute bottom-[-15%] right-[8%] z-[-1]">
+                  <img src="/Ellipse-violet.png" width={264} height={264} />
+                </div>
+                <div className="red absolute bottom-[-20%] right-[39.2%] z-[-1]">
+                  <img src="/Ellipse-red.png" width={30} height={30} />
+                </div>
+              </div>
+
+              <div className="text_right_wrapper lg:mt-5 xl:mt-[4.8rem]">
+                <h3 className="text-[#2F327D] text-4xl">
+                  A <span className="text-accent">User Interface</span> designed
+                  for the classroom
+                </h3>
+
+                <div className="text_des_wrapper flex items-center">
+                  <img
+                    src="/our-feature-logo.png"
+                    width={60}
+                    height={60}
+                    className="lg:mr-2 xl:mr-[1.6rem] mt-[1.2rem]"
+                  />
+                  <p>
+                    Teachers don’t get lost in the grid view{" "}
+                    <br className="hidden lg:inline" /> and have a dedicated
+                    Podium space.
+                  </p>
+                </div>
+
+                <div className="text_des_wrapper flex items-center">
+                  <img
+                    src="/our-feature-logo.png"
+                    width={60}
+                    height={60}
+                    className="lg:mr-2 xl:mr-[1.6rem] mt-[1.2rem]"
+                  />
+                  <p>
+                    TA’s and presenters can be moved to{" "}
+                    <br className="hidden lg:inline" /> the front of the class.
+                  </p>
+                </div>
+
+                <div className="text_des_wrapper flex items-center">
+                  <img
+                    src="/our-feature-logo.png"
+                    width={60}
+                    height={60}
+                    className="lg:mr-2 xl:mr-[1.6rem] mt-[1.2rem]"
+                  />
+                  <p>
+                    Teachers can easily see all students
+                    <br className="hidden lg:inline" /> and class data at one
+                    time.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
           {/* user interface end */}
 
-
-
           {/*tools for teacher start */}
-          
+          <div className="tools_section ">
+            <div className="grid grid-cols-1 lg:grid-cols-2">
+              <div className="tools_right_text mt-[12rem]">
+                <h3 className="text-primary text-4xl mb-5">
+                  Tools{" "}
+                  <span className="text-[#2F327D]">
+                    For Teachers <br className="hidden lg:inline" /> And
+                    Learners
+                  </span>
+                </h3>
+                <p className="md:text-base xl:text-2xl">
+                  Class has a dynamic set of teaching tools built to{" "}
+                  <br className="hidden xl:inline" /> be deployed and used
+                  during class. Teachers can <br className="hidden xl:inline" />{" "}
+                  handout assignments in real-time for students to{" "}
+                  <br className="hidden xl:inline" /> complete and submit.
+                </p>
+              </div>
+
+              <div className="tools_left_img w-full h-[38.15rem] relative">
+                <div className="img_wrapper absolute w-full h-full xl:left-[-23%] ">
+                  <Image
+                    src="/tools-for-teacher-img.png"
+                    alt="tools-for-teacher-img"
+                    fill
+                    className="object-contain"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
           {/*tools for teacher end */}
 
-
-
-
           {/* assessments quizz start */}
-          
+
+          <div className="quizz_section md:mt-[1rem] xl:mt-[17.5rem]">
+            <div className="grid grid-cols-1 lg:grid-cols-2">
+              <div className="quizz_left_img relative w-full h-[40.6rem]">
+                <Image
+                  src="/quizz-img.png"
+                  alt="quiz-img"
+                  fill
+                  className="object-contain"
+                />
+              </div>
+
+              <div className="quizz_right_text mt-4 md:mt-[8rem] xl:mt-[6.46rem]">
+                <h3 className="text-[#2F327D] text-3xl font-semibold mb-12">Assessments, <span className="text-primary">Quizzes</span>, Tests</h3>
+                <p>Easily launch live assignments, quizzes, and <br className="hidden xl:inline"/> tests.
+                Student results are automatically entered in<br className="hidden xl:inline"/> the online gradebook.</p>
+              </div>
+            </div>
+          </div>
+
           {/* assessments quizz end */}
 
-
-
-
           {/* class management start */}
-          
+          <div className="class_management md:mt-1 mt-[9.2rem]">
+              <div className="grid grid-cols-1 lg:grid-cols-2">
+
+              <div className="class_management_text mt-[11rem]">
+                <h3 className="text-primary text-4xl font-semibold mb-[3rem]">Class Management <br className="hidden lg:inline"/> <span className="text-[#2F327D]">Tools for Educators</span></h3>
+                <p className="">Class provides tools to help run and manage the class <br className="hidden lg:inline"/> such as Class Roster, Attendance, and more. With the <br className="hidden lg:inline"/> Gradebook, teachers can review and grade tests and <br className="hidden lg:inline"/> quizzes in real-time.
+                </p>
+              </div>
+
+              <div className="lass_management_img relative w-full lg:h-[34.5rem] h-[34.5rem]">
+                <Image
+                  src="/class-management.png"
+                  alt="class-management"
+                  fill
+                  className="object-contain"
+                />
+              </div>
+
+              
+              </div>
+          </div>
+
           {/* class management end */}
 
 
 
 
+
+
+
+
           {/*one-one discussion start */}
-          
+
+          <div className="one-on-one md:mt-6 xl:mt-[5.1875rem]">
+            <div className="grid grid-cols-1 lg:grid-cols-2">
+                <div className="one-on-one_left_img relative w-full md:[20rem] xl:h-[31.25rem]">
+                 <Image
+                  src="/one-on-one.png"
+                  alt="one-on-one"
+                  fill
+                  className="object-contain"
+                 />
+                </div>
+
+                <div className="one-on-one_right_text md:mt-[4.3125rem] mt-[8.3125rem] md:ml-[0rem] xl:ml-[14.375rem]">
+                 <h3 className="text-4xl text-[#2F327D] mb-[3rem] font-semibold">One-on-One <br className="hidden lg:inline" /><span className="text-primary">Discussions</span></h3>
+                 <p>Teachers and teacher assistants can talk with <br className="hidden lg:inline" /> students privately without leaving the Zoom <br className="hidden lg:inline" /> environment.</p>
+                </div>
+            </div>
+
+            {/* one-one button start */}
+            <div className="btn_div text-center md:mt-8 mt-[5.625rem]">
+              <CustomButtons
+                  title="See more features"
+                  btnType="submit"
+                  containerStyles="
+                   bg-transparent
+                   border border-primary 
+                   transition duration-300 ease-in-out
+                   text-primary
+                   text-2xl
+                   lg:text-sm md:text-base
+                   px-[2rem] py-[0.75rem] 
+                   md:px-[1.25rem] md:py-[1rem]
+                   lg:px-[1.75rem] lg:py-[0.9rem]
+                   xl:px-[3rem] xl:py-[0.95rem]
+                   2xl:px-[3.125rem] 2xl:py-[1rem]
+                   rounded-full 
+                   hover:bg-primary
+                   hover:text-white
+                   "
+                />
+            </div>
+            {/* one-one button end */}
+          </div>
+
           {/*one-one discussion end */}
+        </div>
       </section>
       {/* our features end */}
 
 
+      {/* testimonial start */}
+      <section>
+        <div className="container">
+          <div className="grid grid-cols-1 lg:grid-cols-2">
+            <div className="testimonial_left">
+              <p className="text-[1.25rem] text-[#525596] mb-[3.75rem]"> ——— TESTIMONIAL</p>
+
+              <h3 className="text-black text-6xl font-nunito font-semibold">What They Say?</h3>
+              <p className="mt-[3.25rem] mb-[2.31rem] text-[1.2rem] font-nunito">TOTC has got more than 100k positive ratings <br className="hidden lg:inline"/> from our users around the world. </p>
+              <p className="mb-[3.25rem] text-[1.2rem] font-nunito">Some of the students and teachers were <br className="hidden lg:inline"/>greatly helped by the Skilline.</p>
+              <p className="text-[1.2rem] font-nunito">Are you too? Please give your assessment</p>
+            </div>
+
+            <div className="testimonial_right">
+              <div className="slide_wrapper">
+                <SliderPage />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      {/* testimonial end */}
     </main>
   );
 }

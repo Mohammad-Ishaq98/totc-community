@@ -2,9 +2,14 @@
 @tailwind components;
 @tailwind utilities;
 
-
+@layer base {
+  p {
+    @apply text-[1.375rem] md:text-base sm:text-sm; /* Responsive text sizes */
+  }
+}
 html,
 body {
+  background-color: #FCFCFD;
   max-width: 100vw;
   overflow-x: hidden;
 }
@@ -14,16 +19,30 @@ body {
   padding: 0;
   margin: 0;
 }
+/* Add font variable mappings */
+.font-poppins {
+  font-family: var(--font-poppins), sans-serif;
+}
 
+.font-nunito {
+  font-family: var(--font-nunito), sans-serif;
+}
+
+.font-roboto {
+  font-family: var(--font-roboto), sans-serif;
+}
 h1{
   font-size: 3.375rem;
+  font-family: var(--font-nunito), sans-serif;
 }
 
 h3{
   font-size: 1.5rem;
+  font-family: var(--font-poppins), sans-serif;
 }
 
 p{
-  color : #696984
+  color : #696984;
+  font-family: var(--font-poppins), sans-serif;
 }
 
