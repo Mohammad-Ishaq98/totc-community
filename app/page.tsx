@@ -35,7 +35,7 @@ export default function Home() {
                    md:text-sm
                    lg:text-base 
                    px-[2rem] py-[0.75rem] 
-                   lg:px-[1.5rem] lg:py-[1rem]
+                   lg:px-[1rem] lg:py-[0.7rem] 
                    xl:px-[3rem] xl:py-[0.95rem]
                    2xl:px-[3.125rem] 2xl:py-[1rem]
                    2xl:mr-[1.6rem]
@@ -482,7 +482,7 @@ export default function Home() {
               </div>
 
               <div className="tools_left_img w-full h-[38.15rem] relative">
-                <div className="img_wrapper absolute w-full h-full xl:left-[-23%] ">
+                <div className="img_wrapper absolute w-full h-full xl:left-[-10%] 2xl:left-[-23%]">
                   <Image
                     src="/tools-for-teacher-img.png"
                     alt="tools-for-teacher-img"
@@ -526,9 +526,9 @@ export default function Home() {
           {/* assessments quizz end */}
 
           {/* class management start */}
-          <div className="class_management md:mt-1 mt-[9.2rem]">
+          <div className="class_management sm:mt-10 md:mt-1 mt-[9.2rem]">
             <div className="grid grid-cols-1 lg:grid-cols-2">
-              <div className="class_management_text mt-[11rem]">
+              <div className="class_management_text sm:mt-0 mt-[11rem]">
                 <h3 className="text-primary text-4xl font-semibold mb-[3rem]">
                   Class Management <br className="hidden lg:inline" />{" "}
                   <span className="text-[#2F327D]">Tools for Educators</span>
@@ -706,7 +706,7 @@ export default function Home() {
                       alt="latest-news-left"
                     />
                     {/* img badge */}
-                    <div className="badge absolute right-[10%] bottom-[5%] bg-primary rounded-full inline-block text-white text-sm md:text-lg px-[0.4125rem] py-[0.325rem] md:px-[0.8125rem] md:py-[0.625rem]">
+                    <div className="badge absolute right-[10%] bottom-[5%] bg-primary rounded-full inline-block text-white text-xs lg:text-xs xl:text-lg px-[0.4125rem] py-[0.325rem] md:px-[0.8125rem] md:py-[0.625rem]">
                       PRESS RELEASE
                     </div>
                   </div>
@@ -726,7 +726,7 @@ export default function Home() {
                       alt="latest-news-left"
                     />
                     {/* img badge */}
-                    <div className="badge absolute right-[10%] bottom-[5%] bg-primary rounded-full inline-block text-white text-sm md:text-lg px-[0.4125rem] py-[0.325rem] md:px-[0.8125rem] md:py-[0.625rem]">
+                    <div className="badge absolute right-[10%] bottom-[5%] bg-primary rounded-full inline-block text-white text-xs lg:text-xs xl:text-lg px-[0.4125rem] py-[0.325rem] md:px-[0.8125rem] md:py-[0.625rem]">
                       PRESS RELEASE
                     </div>
                   </div>
@@ -748,7 +748,7 @@ export default function Home() {
                       alt="latest-news-left"
                     />
                     {/* img badge */}
-                    <div className="badge absolute right-[10%] bottom-[5%] bg-primary rounded-full inline-block text-white text-sm md:text-lg px-[0.4125rem] py-[0.325rem] md:px-[0.8125rem] md:py-[0.625rem]">
+                    <div className="badge absolute right-[10%] bottom-[5%] bg-primary rounded-full inline-block text-white text-xs lg:text-xs xl:text-lg px-[0.4125rem] py-[0.325rem] md:px-[0.8125rem] md:py-[0.625rem]">
                       PRESS RELEASE
                     </div>
                   </div>

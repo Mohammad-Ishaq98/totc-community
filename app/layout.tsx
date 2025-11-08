@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Poppins, Nunito_Sans, Roboto } from "next/font/google";
 import "./globals.css";
 import NavBar from "./component/NavBar";
+import Footer from "./component/Footer";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -36,6 +37,7 @@ export default function RootLayout({
       <body className={`${roboto.variable} ${nunito.variable} ${poppins.variable}`}>
         <NavBar />
         {children}
+        <Footer />
       </body>
     </html>
   );
