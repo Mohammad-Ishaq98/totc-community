@@ -133,7 +133,6 @@ export default function Home() {
           {/* section intro */}
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-14">
-
             <div className="intro_container relative text-center shadow-lg shadow-gray-500/50 rounded-xl md:pt-10 xl:pt-[8.125rem] xl:pb-[3.8rem] px-4 py-3 md:py-[1.2rem]">
               <div className="flex justify-center absolute left-[36%] top-[-43%] md:left-[27%] md:top-[-16%] lg:left-[36%] lg:top-[-18%] xl:left-[40%] xl:top-[-16%]">
                 <Image
@@ -180,7 +179,7 @@ export default function Home() {
               </p>
             </div>
 
-           <div className="intro_container relative text-center shadow-lg shadow-gray-500/50 rounded-xl md:pt-10 xl:pt-[8.125rem] xl:pb-[3.8rem] px-4 py-3 md:py-[1.2rem]">
+            <div className="intro_container relative text-center shadow-lg shadow-gray-500/50 rounded-xl md:pt-10 xl:pt-[8.125rem] xl:pb-[3.8rem] px-4 py-3 md:py-[1.2rem]">
               <div className="flex justify-center absolute left-[36%] top-[-43%] md:left-[27%] md:top-[-16%] lg:left-[36%] lg:top-[-18%] xl:left-[40%] xl:top-[-16%]">
                 <Image
                   src="/all-in-one-logo1.png"
@@ -510,9 +509,16 @@ export default function Home() {
               </div>
 
               <div className="quizz_right_text mt-4 md:mt-[8rem] xl:mt-[6.46rem]">
-                <h3 className="text-[#2F327D] text-3xl font-semibold mb-12">Assessments, <span className="text-primary">Quizzes</span>, Tests</h3>
-                <p>Easily launch live assignments, quizzes, and <br className="hidden xl:inline"/> tests.
-                Student results are automatically entered in<br className="hidden xl:inline"/> the online gradebook.</p>
+                <h3 className="text-[#2F327D] text-3xl font-semibold mb-12">
+                  Assessments, <span className="text-primary">Quizzes</span>,
+                  Tests
+                </h3>
+                <p>
+                  Easily launch live assignments, quizzes, and{" "}
+                  <br className="hidden xl:inline" /> tests. Student results are
+                  automatically entered in
+                  <br className="hidden xl:inline" /> the online gradebook.
+                </p>
               </div>
             </div>
           </div>
@@ -521,11 +527,19 @@ export default function Home() {
 
           {/* class management start */}
           <div className="class_management md:mt-1 mt-[9.2rem]">
-              <div className="grid grid-cols-1 lg:grid-cols-2">
-
+            <div className="grid grid-cols-1 lg:grid-cols-2">
               <div className="class_management_text mt-[11rem]">
-                <h3 className="text-primary text-4xl font-semibold mb-[3rem]">Class Management <br className="hidden lg:inline"/> <span className="text-[#2F327D]">Tools for Educators</span></h3>
-                <p className="">Class provides tools to help run and manage the class <br className="hidden lg:inline"/> such as Class Roster, Attendance, and more. With the <br className="hidden lg:inline"/> Gradebook, teachers can review and grade tests and <br className="hidden lg:inline"/> quizzes in real-time.
+                <h3 className="text-primary text-4xl font-semibold mb-[3rem]">
+                  Class Management <br className="hidden lg:inline" />{" "}
+                  <span className="text-[#2F327D]">Tools for Educators</span>
+                </h3>
+                <p className="">
+                  Class provides tools to help run and manage the class{" "}
+                  <br className="hidden lg:inline" /> such as Class Roster,
+                  Attendance, and more. With the{" "}
+                  <br className="hidden lg:inline" /> Gradebook, teachers can
+                  review and grade tests and <br className="hidden lg:inline" />{" "}
+                  quizzes in real-time.
                 </p>
               </div>
 
@@ -537,45 +551,44 @@ export default function Home() {
                   className="object-contain"
                 />
               </div>
-
-              
-              </div>
+            </div>
           </div>
 
           {/* class management end */}
-
-
-
-
-
-
-
 
           {/*one-one discussion start */}
 
           <div className="one-on-one md:mt-6 xl:mt-[5.1875rem]">
             <div className="grid grid-cols-1 lg:grid-cols-2">
-                <div className="one-on-one_left_img relative w-full md:[20rem] xl:h-[31.25rem]">
-                 <Image
+              <div className="one-on-one_left_img relative w-full md:[20rem] xl:h-[31.25rem]">
+                <Image
                   src="/one-on-one.png"
                   alt="one-on-one"
                   fill
                   className="object-contain"
-                 />
-                </div>
+                />
+              </div>
 
-                <div className="one-on-one_right_text md:mt-[4.3125rem] mt-[8.3125rem] md:ml-[0rem] xl:ml-[14.375rem]">
-                 <h3 className="text-4xl text-[#2F327D] mb-[3rem] font-semibold">One-on-One <br className="hidden lg:inline" /><span className="text-primary">Discussions</span></h3>
-                 <p>Teachers and teacher assistants can talk with <br className="hidden lg:inline" /> students privately without leaving the Zoom <br className="hidden lg:inline" /> environment.</p>
-                </div>
+              <div className="one-on-one_right_text md:mt-[4.3125rem] mt-[8.3125rem] md:ml-[0rem] xl:ml-[14.375rem]">
+                <h3 className="text-4xl text-[#2F327D] mb-[3rem] font-semibold">
+                  One-on-One <br className="hidden lg:inline" />
+                  <span className="text-primary">Discussions</span>
+                </h3>
+                <p>
+                  Teachers and teacher assistants can talk with{" "}
+                  <br className="hidden lg:inline" /> students privately without
+                  leaving the Zoom <br className="hidden lg:inline" />{" "}
+                  environment.
+                </p>
+              </div>
             </div>
 
             {/* one-one button start */}
             <div className="btn_div text-center md:mt-8 mt-[5.625rem]">
               <CustomButtons
-                  title="See more features"
-                  btnType="submit"
-                  containerStyles="
+                title="See more features"
+                btnType="submit"
+                containerStyles="
                    bg-transparent
                    border border-primary 
                    transition duration-300 ease-in-out
@@ -591,7 +604,7 @@ export default function Home() {
                    hover:bg-primary
                    hover:text-white
                    "
-                />
+              />
             </div>
             {/* one-one button end */}
           </div>
@@ -601,18 +614,32 @@ export default function Home() {
       </section>
       {/* our features end */}
 
-
       {/* testimonial start */}
       <section>
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-2">
             <div className="testimonial_left">
-              <p className="text-[1.25rem] text-[#525596] mb-[3.75rem]"> ——— TESTIMONIAL</p>
+              <p className="text-[1.25rem] text-[#525596] mb-[3.75rem]">
+                {" "}
+                ——— TESTIMONIAL
+              </p>
 
-              <h3 className="text-black text-6xl font-nunito font-semibold">What They Say?</h3>
-              <p className="mt-[3.25rem] mb-[2.31rem] text-[1.2rem] font-nunito">TOTC has got more than 100k positive ratings <br className="hidden lg:inline"/> from our users around the world. </p>
-              <p className="mb-[3.25rem] text-[1.2rem] font-nunito">Some of the students and teachers were <br className="hidden lg:inline"/>greatly helped by the Skilline.</p>
-              <p className="text-[1.2rem] font-nunito">Are you too? Please give your assessment</p>
+              <h3 className="text-black text-6xl font-nunito font-semibold">
+                What They Say?
+              </h3>
+              <p className="mt-[3.25rem] mb-[2.31rem] text-[1.2rem] font-nunito">
+                TOTC has got more than 100k positive ratings{" "}
+                <br className="hidden lg:inline" /> from our users around the
+                world.{" "}
+              </p>
+              <p className="mb-[3.25rem] text-[1.2rem] font-nunito">
+                Some of the students and teachers were{" "}
+                <br className="hidden lg:inline" />
+                greatly helped by the Skilline.
+              </p>
+              <p className="text-[1.2rem] font-nunito">
+                Are you too? Please give your assessment
+              </p>
             </div>
 
             <div className="testimonial_right">
@@ -624,6 +651,118 @@ export default function Home() {
         </div>
       </section>
       {/* testimonial end */}
+
+      {/* news letter start */}
+      <section className="mt-[10rem]">
+        <div className="container">
+          <div className="latest_news_heading text-center">
+            <h3 className="text-4xl mb-[2.3125rem]">
+              Lastest News and Resources
+            </h3>
+            <p className="text-2xl mb-[6.6875rem]">
+              See the developments that have occurred to TOTC in the world
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div className="latest_news_right">
+              <div className="imga-wrapper relative h-[21.1875rem]">
+                <Image
+                  src="/latest-news-right.png"
+                  alt="latest-news-right"
+                  fill
+                />
+              </div>
+              <div className="img_text">
+                <div className="mt-[2.5rem] mb-[2.15rem] badge bg-primary px-[2.3rem] py-[0.8125rem] rounded-full inline-block text-white">
+                  NEWS
+                </div>
+                <h3 className="text-[1.66rem] text-[#252641] text-pretty font-semibold">
+                  Class adds $30 million to its balance sheet for{" "}
+                  <br className="hidden lg:inline" /> a Zoom-friendly edtech
+                  solution
+                </h3>
+                <p className="text-[#696984] text-xl mt-[2.125rem] mb-[2.1875rem]">
+                  Class, launched less than a year ago by Blackboard co-founder
+                  Michael Chasen, integrates exclusively...
+                </p>
+
+                <Link href="/" className="underline text-[#696984] text-xl">
+                  Read more
+                </Link>
+              </div>
+            </div>
+
+            <div className="latest_news_left">
+
+
+
+                <div className="news_container flex mb-[3.125rem]">
+                  <div className="news-img relative inline-block w-full h-[12.4375rem]">
+                    <Image
+                      src="/latest-news-left.png"
+                      fill
+                      className="object-contain"
+                      alt="latest-news-left"
+                    />
+                    {/* img badge */}
+                    <div className="badge absolute right-[10%] bottom-[5%] bg-primary rounded-full inline-block text-white text-sm md:text-lg px-[0.4125rem] py-[0.325rem] md:px-[0.8125rem] md:py-[0.625rem]">
+                      PRESS RELEASE
+                    </div>
+                  </div>
+                  <div className="news_text ml-[2.5rem]">
+                    <Link href="/"><h3 className="text-xl font-semibold mb-[2.1875rem]">Class Technologies Inc. Closes $30 Million Series A Financing to Meet High Demand</h3></Link>
+                    <p>Class Technologies Inc., the company that created Class,...</p>
+                  </div>
+                </div>
+
+
+                <div className="news_container flex mb-[3.125rem]">
+                  <div className="news-img relative inline-block w-full h-[12.4375rem]">
+                    <Image
+                      src="/latest-news-left.png"
+                      fill
+                      className="object-contain"
+                      alt="latest-news-left"
+                    />
+                    {/* img badge */}
+                    <div className="badge absolute right-[10%] bottom-[5%] bg-primary rounded-full inline-block text-white text-sm md:text-lg px-[0.4125rem] py-[0.325rem] md:px-[0.8125rem] md:py-[0.625rem]">
+                      PRESS RELEASE
+                    </div>
+                  </div>
+                  <div className="news_text ml-[2.5rem]">
+                    <Link href="/"><h3 className="text-xl font-semibold mb-[2.1875rem]">Class Technologies Inc. Closes $30 Million Series A Financing to Meet High Demand</h3></Link>
+                    <p>Class Technologies Inc., the company that created Class,...</p>
+                  </div>
+                </div>
+
+
+
+
+                <div className="news_container flex">
+                  <div className="news-img relative inline-block w-full h-[12.4375rem]">
+                    <Image
+                      src="/latest-news-left.png"
+                      fill
+                      className="object-contain"
+                      alt="latest-news-left"
+                    />
+                    {/* img badge */}
+                    <div className="badge absolute right-[10%] bottom-[5%] bg-primary rounded-full inline-block text-white text-sm md:text-lg px-[0.4125rem] py-[0.325rem] md:px-[0.8125rem] md:py-[0.625rem]">
+                      PRESS RELEASE
+                    </div>
+                  </div>
+                  <div className="news_text ml-[2.5rem]">
+                    <Link href="/"><h3 className="text-xl font-semibold mb-[2.1875rem]">Class Technologies Inc. Closes $30 Million Series A Financing to Meet High Demand</h3></Link>
+                    <p>Class Technologies Inc., the company that created Class,...</p>
+                  </div>
+                </div>
+              
+            </div>
+          </div>
+        </div>
+      </section>
+      {/* news letter end */}
     </main>
   );
 }
